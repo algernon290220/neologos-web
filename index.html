@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neologos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #faf9f7;
+      color: #1a1a1a;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      padding: 2rem;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 560px;
+    }
+
+    .wordmark {
+      font-size: clamp(42px, 8vw, 64px);
+      font-weight: 300;
+      letter-spacing: 0.14em;
+      color: #1a1a1a;
+      margin-bottom: 0.2rem;
+    }
+
+    .domain {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      color: #999;
+      margin-bottom: 2.5rem;
+    }
+
+    .divider {
+      width: 36px;
+      height: 1px;
+      background: #ccc;
+      margin: 0 auto 2.5rem;
+    }
+
+    .quote {
+      font-size: clamp(16px, 2.5vw, 19px);
+      font-style: italic;
+      font-weight: 300;
+      line-height: 1.75;
+      color: #444;
+      margin-bottom: 0.85rem;
+    }
+
+    .attribution {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #aaa;
+      margin-bottom: 3rem;
+    }
+
+    .coming-soon {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="wordmark">Neologos</h1>
+    <p class="domain">neologos.world</p>
+    <div class="divider"></div>
+    <p class="quote">"The world will be saved, if it can be saved,<br>by those who make space for genuine conversation."</p>
+    <p class="attribution">— adapted from André Gide</p>
+    <p class="coming-soon">Something is coming &nbsp;·&nbsp; Stay curious</p>
+  </div>
+</body>
+</html>
